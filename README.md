@@ -17,7 +17,7 @@ App 本身**不带任何影视内容**，只管理信息 + 播放你自己配的
 | 项目 | 值 |
 | --- | --- |
 | 安装包 | `影牛TV-1.0.apk`（10.1 MB，APK Signature Scheme v2 签名，Android 7+ 通用） |
-| 包名 | `com.moovie.tv` |
+| 包名 | `com.vipxintian.moovie` |
 | 最低系统 | Android 9（API 28），目标 API 28 |
 | 支持形态 | 电视（Leanback 启动器图标 + 320×180 banner）/ 手机平板横屏也能用 |
 
