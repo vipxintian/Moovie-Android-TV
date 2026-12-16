@@ -20,7 +20,7 @@
 
 1. **U 盘**：APK 拷到 U 盘 → 插电视 → 用电视「文件管理 / U 盘安装」打开。
 2. **局域网 ADB**：电视与电脑同一 WiFi，电视开「ADB 调试」，电脑执行
-   `adb connect 电视IP:5555` → `adb install -r 影牛TV-1.1.apk`
+   `adb connect 电视IP:5555` → `adb install -r 影牛TV.apk`
 3. 当贝 / 沙发等市场的「本地安装」入口。
 
 > 首次启动提示「未知来源」时允许一次即可。图标名是「影牛TV」。
