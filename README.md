@@ -1,4 +1,4 @@
-# 影牛TV · Android TV 版使用说明（v1.1）
+# 影牛TV · Android TV 版使用说明
 
 给电视用的「观影管理 + 自动找源播放器」：按 Moovie 影牛（mooviebox.c2v2.com）公开前端代码里的协议与规则做的电视客户端。
 
